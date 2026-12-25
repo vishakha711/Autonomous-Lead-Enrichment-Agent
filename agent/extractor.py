@@ -110,12 +110,12 @@ def extract_company_information(
     website_context = website_data.get(
         "combined_text",
         ""
-    )
+    )[:18000]
 
     search_context = json.dumps(
         search_data,
         ensure_ascii=False
-    )
+    )[:4000]
 
     email_context = website_data.get("emails", [])
     linkedin_context = website_data.get("linkedin_links", [])
@@ -155,9 +155,13 @@ INSTRUCTIONS:
 9. Do not treat search snippets as verified facts if the evidence
    does not clearly establish the connection.
 
-Return the information in the required structured format.
-"""
-
+Return the information in valid JSON format matching the
+provided Pydantic schema. Do not include any text outside
+the JSON object."""
+    prompt += (
+        "\nReturn ONLY a JSON object matching this JSON schema:\n"
+        + json.dumps(CompanyExtraction.model_json_schema())
+    )
     structured_model = model.with_structured_output(
         CompanyExtraction,
         method="json_mode",
