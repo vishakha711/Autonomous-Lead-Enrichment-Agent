@@ -1,1 +1,260 @@
-[]
+[
+    {
+        "domain": "postman.com",
+        "status": "success",
+        "company_overview": "Postman provides an API platform that streamlines the entire API lifecycle, enabling developers to design, test, monitor, and manage APIs efficiently. It serves millions of developers and hundreds of thousands of companies worldwide.",
+        "target_audience": [
+            "Software developers and API engineers",
+            "Product and engineering teams in enterprises",
+            "Technical leaders and DevOps teams"
+        ],
+        "contact_points": [
+            "info@postman.com",
+            "info-jp@postman.com"
+        ],
+        "leadership": [
+            {
+                "name": "Abhinav Asthana",
+                "role": "CEO & Co-founder",
+                "linkedin_url": null,
+                "source_url": "https://postman.com/about"
+            },
+            {
+                "name": "Ankit Sobti",
+                "role": "Co-founder",
+                "linkedin_url": null,
+                "source_url": "https://postman.com/about"
+            },
+            {
+                "name": "Abhijit Kane",
+                "role": "Co-founder",
+                "linkedin_url": null,
+                "source_url": "https://postman.com/about"
+            },
+            {
+                "name": "Melody Maner",
+                "role": "Head of Global Account Development & Product Advocacy",
+                "linkedin_url": null,
+                "source_url": "https://inc42.com/company/postman/people"
+            },
+            {
+                "name": "Shruthi Venkatesh",
+                "role": "Head of Marketing Creative",
+                "linkedin_url": null,
+                "source_url": "https://inc42.com/company/postman/people"
+            },
+            {
+                "name": "Monika Gunalan",
+                "role": "Head of People, APAC",
+                "linkedin_url": null,
+                "source_url": "https://inc42.com/company/postman/people"
+            },
+            {
+                "name": "Preetham M",
+                "role": "Head of Product, API Operations",
+                "linkedin_url": null,
+                "source_url": "https://inc42.com/company/postman/people"
+            },
+            {
+                "name": "Grant King",
+                "role": "Head of Cloud Platform",
+                "linkedin_url": null,
+                "source_url": "https://inc42.com/company/postman/people"
+            }
+        ],
+        "confidence_score": 1.0,
+        "source_urls": [
+            "https://postman.com/about",
+            "https://postman.com",
+            "https://inc42.com/company/postman/people",
+            "https://postman.com/about-us",
+            "https://postman.com/company",
+            "https://postman.com/company/about-postman",
+            "https://postman.com/company/careers",
+            "https://postman.com/company/contact-us"
+        ],
+        "token_usage": {
+            "input_tokens": 5756,
+            "output_tokens": 1272,
+            "total_tokens": 7028
+        },
+        "estimated_cost_usd": 0.0028026,
+        "tavily_searches": 1,
+        "error": null
+    },
+    {
+        "domain": "supabase.com",
+        "status": "success",
+        "company_overview": "Supabase is an open‑source Postgres‑based development platform that provides databases, authentication, storage, realtime, edge functions and vector search as a unified backend‑as‑a‑service. It enables developers and companies to build and scale applications quickly without vendor lock‑in.",
+        "target_audience": [
+            "Developers building web, mobile, and AI applications",
+            "Startups and fast‑growing companies needing a scalable backend",
+            "Enterprises seeking an open‑source Firebase alternative"
+        ],
+        "contact_points": [
+            "abuse@supabase.com",
+            "help-events@supabase.com",
+            "legal@supabase.com",
+            "privacy@supabase.com",
+            "security@supabase.com"
+        ],
+        "leadership": [
+            {
+                "name": "Paul Copplestone",
+                "role": "CEO & Co-Founder",
+                "linkedin_url": null,
+                "source_url": "https://www.linkedin.com/company/supabase"
+            },
+            {
+                "name": "Ant Wilson",
+                "role": "Co-Founder & CTO",
+                "linkedin_url": null,
+                "source_url": "https://www.linkedin.com/company/supabase"
+            },
+            {
+                "name": "Scott Buxton",
+                "role": "Chief Financial Officer",
+                "linkedin_url": null,
+                "source_url": "https://www.linkedin.com/company/supabase"
+            },
+            {
+                "name": "Greg Kress",
+                "role": "Founder Advocate",
+                "linkedin_url": null,
+                "source_url": "https://www.linkedin.com/company/supabase"
+            },
+            {
+                "name": "Bil Harmer",
+                "role": "CISO",
+                "linkedin_url": null,
+                "source_url": "https://www.linkedin.com/company/supabase"
+            },
+            {
+                "name": "Aaron Cort",
+                "role": "Interim CMO",
+                "linkedin_url": null,
+                "source_url": "https://www.linkedin.com/company/supabase"
+            },
+            {
+                "name": "Rory Wilding",
+                "role": "Chief Operating Officer / CCO",
+                "linkedin_url": null,
+                "source_url": "https://justraisedfunding.com/founders/craig-cannon-10313"
+            },
+            {
+                "name": "Tracy Lane",
+                "role": "General Counsel",
+                "linkedin_url": null,
+                "source_url": "https://justraisedfunding.com/founders/craig-cannon-10313"
+            },
+            {
+                "name": "Chase Granberry",
+                "role": "Head of Elixir Development",
+                "linkedin_url": null,
+                "source_url": "https://justraisedfunding.com/founders/craig-cannon-10313"
+            },
+            {
+                "name": "Inian Parameshwaran",
+                "role": "Head of Product",
+                "linkedin_url": null,
+                "source_url": "https://justraisedfunding.com/founders/craig-cannon-10313"
+            },
+            {
+                "name": "Michael Baamonde",
+                "role": "Head of Platform",
+                "linkedin_url": null,
+                "source_url": "https://justraisedfunding.com/founders/craig-cannon-10313"
+            },
+            {
+                "name": "Tyler Fontaine",
+                "role": "Head of Support",
+                "linkedin_url": null,
+                "source_url": "https://justraisedfunding.com/founders/craig-cannon-10313"
+            },
+            {
+                "name": "Chris Caruso",
+                "role": "Chief of Staff",
+                "linkedin_url": null,
+                "source_url": "https://theorg.com/org/supabase/teams/solutions-architecture"
+            }
+        ],
+        "confidence_score": 1.0,
+        "source_urls": [
+            "https://supabase.com",
+            "https://supabase.com/about",
+            "https://www.linkedin.com/company/supabase",
+            "https://justraisedfunding.com/founders/craig-cannon-10313",
+            "https://theorg.com/org/supabase/teams/solutions-architecture",
+            "https://nubiapage.com/supabase-review-2026-pricing-login-company-alternatives-download-and-user-experience",
+            "https://supabase.com/company",
+            "https://supabase.com/contact-us",
+            "https://supabase.com/contact/sales"
+        ],
+        "token_usage": {
+            "input_tokens": 3977,
+            "output_tokens": 1896,
+            "total_tokens": 5873
+        },
+        "estimated_cost_usd": 0.00265857,
+        "tavily_searches": 1,
+        "error": null
+    },
+    {
+        "domain": "vapi.ai",
+        "status": "success",
+        "company_overview": "Vapi provides a unified Voice AI platform that enables developers and enterprises to build, deploy, and monitor advanced voice agents at scale. The solution offers enterprise‑grade features such as low‑latency infrastructure, AI guardrails, and compliance certifications.",
+        "target_audience": [
+            "Developers building voice AI applications",
+            "Enterprises seeking voice automation and customer support solutions",
+            "Large organizations (e.g., Fortune 100) requiring scalable, compliant voice platforms"
+        ],
+        "contact_points": [],
+        "leadership": [
+            {
+                "name": "Jordan Dearsley",
+                "role": "Founder & CEO",
+                "linkedin_url": null,
+                "source_url": "https://www.linkedin.com/company/vapi-ai"
+            },
+            {
+                "name": "Nikhil Gupta",
+                "role": "Founder & CTO",
+                "linkedin_url": null,
+                "source_url": "https://www.linkedin.com/company/vapi-ai"
+            },
+            {
+                "name": "Nathalie Criou",
+                "role": "VP of Product",
+                "linkedin_url": null,
+                "source_url": "https://exa.ai/exapedia/vapi"
+            },
+            {
+                "name": "Jeff Liu",
+                "role": "SVP of Engineering",
+                "linkedin_url": null,
+                "source_url": "https://exa.ai/exapedia/vapi"
+            },
+            {
+                "name": "Jayson Noland",
+                "role": "Chief Financial Officer",
+                "linkedin_url": null,
+                "source_url": "https://exa.ai/exapedia/vapi"
+            }
+        ],
+        "confidence_score": 0.85,
+        "source_urls": [
+            "https://vapi.ai",
+            "https://www.linkedin.com/company/vapi-ai",
+            "https://tracxn.com/d/companies/vapi/___SoH-BLiCayDw_mTGLHOiTAhjxhsyDFWfZsDK9vzq4g",
+            "https://exa.ai/exapedia/vapi"
+        ],
+        "token_usage": {
+            "input_tokens": 2576,
+            "output_tokens": 862,
+            "total_tokens": 3438
+        },
+        "estimated_cost_usd": 0.0014621,
+        "tavily_searches": 1,
+        "error": null
+    }
+]
