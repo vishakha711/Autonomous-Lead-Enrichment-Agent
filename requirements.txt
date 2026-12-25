@@ -1,0 +1,8 @@
+langgraph
+langchain-core
+langchain-groq
+langchain-tavily
+playwright
+beautifulsoup4
+pydantic
+python-dotenv
