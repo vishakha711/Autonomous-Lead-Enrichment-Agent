@@ -29,7 +29,6 @@ and external search.
 - Pydantic
 - Tavily Search
 
-```
 
 ## Setup (Python 3.11)
 
@@ -68,3 +67,4 @@ LEAD_ENRICHMENT_AGENT/
 ├── .env.example
 ├── .gitignore
 └── README.md
+```
