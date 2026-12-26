@@ -3,7 +3,7 @@ import json
 
 from dotenv import load_dotenv
 from langchain_groq import ChatGroq
-
+import requests
 from agent.schemas import CompanyExtraction
 
 load_dotenv()
@@ -18,7 +18,9 @@ def get_model():
     return ChatGroq(
         model=model_name,
         temperature=0,
-        max_tokens=2000
+        max_tokens=2000,
+        reasoning_effort="low",
+        max_retries=5
     )
 
 
@@ -99,18 +101,45 @@ def calculate_confidence(extraction, website_data, search_data):
 
     return round(min(score, 1.0), 2)
 
+def find_linkedin(name, company):
+    key = os.getenv("TAVILY_API_KEY")
+    try:
+        r = requests.post(
+            "https://api.tavily.com/search",
+            headers={"Authorization": f"Bearer {key}"},
+            json={"query": f"{name} {company} LinkedIn",
+                  "include_domains": ["linkedin.com"], "max_results": 5},
+            timeout=20,
+        )
+        r.raise_for_status()
+        for item in r.json().get("results", []):
+            url = item.get("url", "")
+            title = item.get("title", "").lower()
+            text = title + " " + item.get("content", "").lower()
+            if ("linkedin.com/in/" in url and company in text
+                    and all(p in title for p in name.lower().split())):
+                return url
+    except requests.RequestException:
+        pass
+    return None 
 
 def extract_company_information(
     domain,
     website_data,
     search_data
 ):
+    blocked = ("nubiapage.com", "rayaadvisory.com", "justraisedfunding.com")
+    search_data = [
+        item for item in search_data
+        if not any(b in (item.get("url") or "") for b in blocked)
+    ]
+
     model = get_model()
 
     website_context = website_data.get(
         "combined_text",
         ""
-    )[:18000]
+    )[:8000]
 
     search_context = json.dumps(
         search_data,
@@ -162,6 +191,7 @@ the JSON object."""
         "\nReturn ONLY a JSON object matching this JSON schema:\n"
         + json.dumps(CompanyExtraction.model_json_schema())
     )
+    prompt += "\nList at most 8 leaders and at most 5 source_urls. Keep it short."
     structured_model = model.with_structured_output(
         CompanyExtraction,
         method="json_mode",
@@ -221,6 +251,20 @@ the JSON object."""
 
     final_data["contact_points"] = final_contacts
     final_data["source_urls"] = extracted_sources
+
+    for person in final_data["leadership"]:
+        if "linkedin.com/in/" not in (person.get("linkedin_url") or ""):
+            person["linkedin_url"] = None
+            
+    for person in final_data["leadership"][:8]:
+        if not person.get("linkedin_url"):
+            person["linkedin_url"] = find_linkedin(
+                person["name"], domain.split(".")[0])
+
+    leaders = final_data["leadership"]
+    if leaders:
+        missing = sum(not p["linkedin_url"] for p in leaders)
+        confidence = round(confidence - 0.10 * missing / len(leaders), 2)
 
     return {
         "extracted_data": final_data,
