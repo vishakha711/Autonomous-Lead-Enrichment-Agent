@@ -29,6 +29,26 @@ and external search.
 - Pydantic
 - Tavily Search
 
+```
+
+## Setup (Python 3.11)
+
+```bash
+git clone https://github.com/vishakha711/Autonomous-Lead-Enrichment-Agent
+cd Autonomous-Lead-Enrichment-Agent
+pip install -r requirements.txt
+playwright install chromium
+```
+
+Copy `.env.example` to `.env` and add your keys.
+
+## Run
+
+```bash
+python main.py
+```
+
+Results are saved to `output/output.json`.
 ## Project Structure
 
 ```text
